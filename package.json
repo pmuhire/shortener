@@ -6,9 +6,9 @@
   "author": "Muhire Patrick",
   "license": "ISC",
   "scripts": {
-    "build": "npx tsc",
-    "start": "node dist/App.js",
-    "dev": "nodemon src/App.ts",
+    "build": "node init && npx tsc",
+    "start": "node init && node dist/App.js",
+    "dev": "node init && nodemon src/App.ts",
     "db:migrate": "npx prisma migrate dev --name user-entity --create-only && npx prisma generate",
     "db:push": "npx prisma db push",
     "test": "jest"
